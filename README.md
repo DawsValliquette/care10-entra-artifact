@@ -1,7 +1,20 @@
 # Microsoft Entra ID Lab
-This repository covers basic user and group management, as well as the creation of a conditional access policy in Microsoft Entra ID. Microsoft Entra ID is a cloud based Active Directory solution that allows an administrator to manage different aspects of an organization, mainly users, groups, and permissions.
+This repository covers basic user and group management, as well as the creation of a conditional access policy for the sake of Multi Factor Authentication in Microsoft Entra ID. Microsoft Entra ID is a cloud based Active Directory solution that allows an administrator to manage different aspects of an organization, mainly users, groups, and permissions.
 This was built using a free trial of Microsoft Entra ID, with the main purpose of gaining hands on experience with cloud based active directory. While Entra ID is very widely used, there's a lot of businesses which have not adopted it, and could benefit from doing so.
 
 # User and Group Creation
+## Users
+Three users have been created for the sake of testing. They are as follows:
+- Daniel Mitchell (dmitchell)
+- Sophia Bennett (sbennett)
+- Ethan Carter (ecarter)
 
-# Conditional Access Policy Creation
+During creation of these users, I set it so that they would require a password change on first login, and to generate a secure password to ensure nobody but the desired user has access during initial setup.
+<img src="screenshots/user-password-change.png">
+
+When a user first logs in they will be prompted with this screen. The password they create will also have basic security requirements that Microsoft includes by default. You can't make the password something like "password123"
+<img src="screenshots/user-password-prompt.png">
+
+## Groups
+
+# Multi Factor Authentication Enforcement
