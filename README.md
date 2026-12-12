@@ -15,6 +15,18 @@ During creation of these users, I set it so that they would require a password c
 When a user first logs in they will be prompted with this screen. The password they create will also have basic security requirements that Microsoft includes by default. You can't make the password something like "password123"
 <img src="screenshots/user-password-prompt.png">
 
-## Groups
+After creating all users, the users screen is now populated with our 3 test users.
+<img src="screenshots/users-active.png">
+
+## Groups and Roles
+Groups in Entra exist to group users to allow for changes to effect multiple users at once, this is different from Roles. Roles are built-in groups that set permissions for users inside them. 
+
+For this lab I have created a group called 'IT Department' which consists of myself as an Owner, and Daniel and Sophia as Members. Ethan has been excluded for something we'll be testing later. 
+
+In Roles, myself, Daniel, and Sophia have been assigned the Global Administrator Role, allowing global access to nearly all settings in this domain. Ethan has been assigned the Helpdesk Administrator role, giving him the ability to reset passwords, monitor service health, and other Helpdesk tasks without giving him too much access.
+
+
+This is the members page of the IT Department Group.
+<img src="screenshots/group-it-department.png">
 
 # Multi Factor Authentication Enforcement
