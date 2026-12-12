@@ -40,6 +40,7 @@ This is a screenshot of the policy settings before putting them into effect.
 <img src="screenshots/mfa-require.png">
 
 After applying this policy, Daniel is required to set up MFA.
-<img src="screenshots/mfa.setup.png">
+
+<img src="screenshots/mfa-setup.png">
 
 As Ethan is not part of the IT Department group, when logging into his account we were not prompted for MFA and sent straight to the homepage.
