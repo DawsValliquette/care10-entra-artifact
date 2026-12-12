@@ -30,3 +30,16 @@ This is the members page of the IT Department Group.
 <img src="screenshots/group-it-department.png">
 
 # Multi Factor Authentication Enforcement
+The goal of this step is enforce Multi Factor Authentication for users in the IT Department group. When logging into Daniel or Sophia's accounts I should be prompted to set up MFA, while logging into Ethan's account should prompt this.
+
+To accomplish this we'll create a conditional access policy. A conditional access policy targets users or a group of users and only allow access to certain resources if conditions are met. Among those condition is Requiring MFA.
+
+It should be noted that Microsoft has security defaults which have to be disabled to create a policy which manages MFA. By default all accounts should require MFA, but didn't during initial setup with Daniel's account.
+
+This is a screenshot of the policy settings before putting them into effect.
+<img src="screenshots/mfa-require.png">
+
+After applying this policy, Daniel is required to set up MFA.
+<img src="screenshots/mfa.setup.png">
+
+As Ethan is not part of the IT Department group, when logging into his account we were not prompted for MFA and sent straight to the homepage.
